@@ -1,73 +1,8 @@
 [
   {
     "semana": 1,
-    "tituloSemana": "Fin de semana 18/10",
-    "estado": "FIN DE SEMANA ACTUAL",
-    "eventos": [
-      {
-        "categoria": "NASCAR CUP SERIES",
-        "categoriaClase": "nascar",
-        "evento": "Freeway Insurance 500",
-        "circuito": "Phoenix Raceway (EE.UU.)",
-        "logoUrl": "",
-        "sesiones": [
-          {
-            "dia": "VIERNES 16/10",
-            "nombre": "NASCAR Craftsman Truck Series - Clasificación",
-            "fechaUtc": "2026-10-16T20:35:00Z",
-            "horaOriginal": "20:35 UTC",
-            "destacado": false
-          },
-          {
-            "dia": "VIERNES 16/10",
-            "nombre": "NASCAR Craftsman Truck Series - Carrera (NASCAR CRAFTSMAN Truck Series Race at Phoenix)",
-            "fechaUtc": "2026-10-16T23:30:00Z",
-            "horaOriginal": "23:30 UTC",
-            "destacado": false
-          },
-          {
-            "dia": "SÁBADO 17/10",
-            "nombre": "NASCAR Xfinity Series - Clasificación",
-            "fechaUtc": "2026-10-17T19:05:00Z",
-            "horaOriginal": "19:05 UTC",
-            "destacado": false
-          },
-          {
-            "dia": "SÁBADO 17/10",
-            "nombre": "NASCAR Cup Series - Clasificación",
-            "fechaUtc": "2026-10-17T21:35:00Z",
-            "horaOriginal": "21:35 UTC",
-            "destacado": true
-          },
-          {
-            "dia": "SÁBADO 17/10",
-            "nombre": "NASCAR Xfinity Series - Carrera (Timberland PRO 200)",
-            "fechaUtc": "2026-10-17T23:30:00Z",
-            "horaOriginal": "23:30 UTC",
-            "destacado": false
-          },
-          {
-            "dia": "DOMINGO 18/10",
-            "nombre": "NASCAR Cup Series - Carrera - Principal (Freeway Insurance 500)",
-            "fechaUtc": "2026-10-18T18:00:00Z",
-            "horaOriginal": "18:00 UTC",
-            "destacado": true
-          },
-          {
-            "dia": "DOMINGO 18/10",
-            "nombre": "NASCAR Cup Series - Carrera - Principal (Freeway Insurance 500)",
-            "fechaUtc": "2026-10-18T19:00:00Z",
-            "horaOriginal": "19:00 UTC",
-            "destacado": true
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "semana": 2,
     "tituloSemana": "Fin de semana 25/10",
-    "estado": "PRÓXIMO FIN DE SEMANA",
+    "estado": "FIN DE SEMANA ACTUAL",
     "eventos": [
       {
         "categoria": "FORMULA 1",
@@ -167,7 +102,7 @@
       {
         "categoria": "MOTOGP",
         "categoriaClase": "motogp",
-        "evento": "GRAND PRIX OF AUSTRALIA ",
+        "evento": "RED BULL GRAND PRIX OF AUSTRALIA",
         "circuito": "Phillip Island",
         "logoUrl": "",
         "sesiones": [
@@ -190,9 +125,9 @@
     ]
   },
   {
-    "semana": 3,
+    "semana": 2,
     "tituloSemana": "Fin de semana 01/11",
-    "estado": "FUTURO",
+    "estado": "PRÓXIMO FIN DE SEMANA",
     "eventos": [
       {
         "categoria": "FORMULA 1",
@@ -261,7 +196,7 @@
           },
           {
             "dia": "VIERNES 30/10",
-            "nombre": "NASCAR Craftsman Truck Series - Carrera (NASCAR CRAFTSMAN Truck Series Race at Martinsville)",
+            "nombre": "NASCAR Craftsman Truck Series - Carrera (Black's Tire 200 presented by Down East Heating & Air Conditioning)",
             "fechaUtc": "2026-10-30T22:00:00Z",
             "horaOriginal": "22:00 UTC",
             "destacado": false
@@ -275,7 +210,7 @@
           },
           {
             "dia": "SÁBADO 31/10",
-            "nombre": "NASCAR Xfinity Series - Carrera (NASCAR O'Reilly Auto Parts Series Race at Martinsville)",
+            "nombre": "NASCAR Xfinity Series - Carrera (National Debt Relief 250)",
             "fechaUtc": "2026-10-31T20:00:00Z",
             "horaOriginal": "20:00 UTC",
             "destacado": false
@@ -359,7 +294,7 @@
     ]
   },
   {
-    "semana": 4,
+    "semana": 3,
     "tituloSemana": "Fin de semana 08/11",
     "estado": "FUTURO",
     "eventos": [
@@ -403,6 +338,78 @@
             "nombre": "F1 - Carrera Principal",
             "fechaUtc": "2026-11-08T17:00:00Z",
             "horaOriginal": "14:00 Local (-03)",
+            "destacado": true
+          }
+        ]
+      },
+      {
+        "categoria": "NASCAR CUP SERIES",
+        "categoriaClase": "nascar",
+        "evento": "NASCAR Championship Race",
+        "circuito": "Homestead-Miami Speedway (EE.UU.)",
+        "logoUrl": "",
+        "sesiones": [
+          {
+            "dia": "VIERNES 06/11",
+            "nombre": "NASCAR Craftsman Truck Series - Clasificación",
+            "fechaUtc": "2026-11-06T19:30:00Z",
+            "horaOriginal": "19:30 UTC",
+            "destacado": false
+          },
+          {
+            "dia": "VIERNES 06/11",
+            "nombre": "NASCAR Craftsman Truck Series - Carrera (NASCAR CRAFTSMAN Truck Series Championship Race)",
+            "fechaUtc": "2026-11-06T23:55:00Z",
+            "horaOriginal": "23:55 UTC",
+            "destacado": false
+          },
+          {
+            "dia": "SÁBADO 07/11",
+            "nombre": "NASCAR Craftsman Truck Series - Carrera (NASCAR CRAFTSMAN Truck Series Championship Race)",
+            "fechaUtc": "2026-11-07T00:30:00Z",
+            "horaOriginal": "00:30 UTC",
+            "destacado": false
+          },
+          {
+            "dia": "SÁBADO 07/11",
+            "nombre": "NASCAR Xfinity Series - Clasificación",
+            "fechaUtc": "2026-11-07T18:00:00Z",
+            "horaOriginal": "18:00 UTC",
+            "destacado": false
+          },
+          {
+            "dia": "SÁBADO 07/11",
+            "nombre": "NASCAR Cup Series - Clasificación",
+            "fechaUtc": "2026-11-07T19:30:00Z",
+            "horaOriginal": "19:30 UTC",
+            "destacado": true
+          },
+          {
+            "dia": "SÁBADO 07/11",
+            "nombre": "NASCAR Xfinity Series - Carrera (NASCAR O'Reilly Auto Parts Series Championship Race)",
+            "fechaUtc": "2026-11-07T21:10:00Z",
+            "horaOriginal": "21:10 UTC",
+            "destacado": false
+          },
+          {
+            "dia": "SÁBADO 07/11",
+            "nombre": "NASCAR Xfinity Series - Carrera (NASCAR O'Reilly Auto Parts Series Championship Race)",
+            "fechaUtc": "2026-11-07T22:00:00Z",
+            "horaOriginal": "22:00 UTC",
+            "destacado": false
+          },
+          {
+            "dia": "DOMINGO 08/11",
+            "nombre": "NASCAR Cup Series - Carrera - Principal (NASCAR Championship Race)",
+            "fechaUtc": "2026-11-08T19:00:00Z",
+            "horaOriginal": "19:00 UTC",
+            "destacado": true
+          },
+          {
+            "dia": "DOMINGO 08/11",
+            "nombre": "NASCAR Cup Series - Carrera - Principal (NASCAR Championship Race)",
+            "fechaUtc": "2026-11-08T20:00:00Z",
+            "horaOriginal": "20:00 UTC",
             "destacado": true
           }
         ]
@@ -463,7 +470,7 @@
     ]
   },
   {
-    "semana": 5,
+    "semana": 4,
     "tituloSemana": "Fin de semana 14/11",
     "estado": "FUTURO",
     "eventos": [
@@ -500,7 +507,7 @@
     ]
   },
   {
-    "semana": 6,
+    "semana": 5,
     "tituloSemana": "Fin de semana 22/11",
     "estado": "FUTURO",
     "eventos": [
@@ -574,7 +581,7 @@
     ]
   },
   {
-    "semana": 7,
+    "semana": 6,
     "tituloSemana": "Fin de semana 29/11",
     "estado": "FUTURO",
     "eventos": [
@@ -692,7 +699,7 @@
     ]
   },
   {
-    "semana": 8,
+    "semana": 7,
     "tituloSemana": "Fin de semana 06/12",
     "estado": "FUTURO",
     "eventos": [
