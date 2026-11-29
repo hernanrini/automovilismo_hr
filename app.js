@@ -10,12 +10,13 @@ document.addEventListener("DOMContentLoaded", () => {
 async function cargarAgenda() {
     const contenedor = document.getElementById("contenedor-principal");
     try {
-        const respuesta = await fetch("carreras.json");
+        // Evitamos caché agresiva añadiendo timestamp si hace falta
+        const respuesta = await fetch(`carreras.json?t=${Date.now()}`);
         if (!respuesta.ok) {
             throw new Error(`HTTP error! status: ${respuesta.status}`);
         }
         agendaGlobal = await respuesta.json();
-        
+
         if (!Array.isArray(agendaGlobal) || agendaGlobal.length === 0) {
             if (contenedor) {
                 contenedor.innerHTML = `<p class="sin-resultados">El archivo carreras.json está vacío o no tiene el formato correcto.</p>`;
@@ -49,20 +50,36 @@ function configurarFiltrosEstaticos() {
     });
 }
 
+function semanaTieneEventosVigentes(semana, hoyIsoDate) {
+    if (!semana || !Array.isArray(semana.eventos)) return false;
+    return semana.eventos.some(evento =>
+        Array.isArray(evento.sesiones) &&
+        evento.sesiones.some(sesion => {
+            if (!sesion.fechaUtc) return false;
+            const fechaSesion = sesion.fechaUtc.split("T")[0];
+            return fechaSesion >= hoyIsoDate;
+        })
+    );
+}
+
 function renderizarAgenda() {
     const contenedor = document.getElementById("contenedor-principal");
     if (!contenedor) return;
-    
+
     contenedor.innerHTML = "";
 
+    const hoyIsoDate = new Date().toISOString().split("T")[0];
+    const semanasVigentes = agendaGlobal.filter(sem => semanaTieneEventosVigentes(sem, hoyIsoDate));
+    const baseSemanas = semanasVigentes.length > 0 ? semanasVigentes : agendaGlobal;
+
     const esFiltroGeneral = (filtroActual === "todas" || filtroActual === "todos");
-    
-    let semanasAMostrar = agendaGlobal;
+
+    let semanasAMostrar = baseSemanas;
     if (esFiltroGeneral) {
-        semanasAMostrar = agendaGlobal.slice(0, 3);
+        semanasAMostrar = baseSemanas.slice(0, 3);
     }
 
-    semanasAMostrar.forEach(semana => {
+    semanasAMostrar.forEach((semana, indiceVisible) => {
         let HTMLTarjetasCategorias = "";
         let eventosVisiblesCount = 0;
 
@@ -94,16 +111,16 @@ function renderizarAgenda() {
 
                 listaSesiones.forEach(sesion => {
                     const fechaObj = new Date(sesion.fechaUtc);
-                    const horaLocal = !isNaN(fechaObj) 
-                        ? fechaObj.toLocaleTimeString([], { 
-                            hour: '2-digit', 
-                            minute: '2-digit', 
-                            hour12: false 
+                    const horaLocal = !isNaN(fechaObj)
+                        ? fechaObj.toLocaleTimeString([], {
+                            hour: '2-digit',
+                            minute: '2-digit',
+                            hour12: false
                           })
                         : 'A confirmar';
 
-                    const subcategoriaTag = sesion.divisional 
-                        ? `<span class="badge-divisional">${sesion.divisional}</span>` 
+                    const subcategoriaTag = sesion.divisional
+                        ? `<span class="badge-divisional">${sesion.divisional}</span>`
                         : '';
 
                     HTMLFilasSesiones += `
@@ -149,13 +166,14 @@ function renderizarAgenda() {
             return;
         }
 
+        const esPrimera = indiceVisible === 0;
         const bloque = document.createElement("section");
-        bloque.className = `bloque-finde ${semana.semana === 1 ? 'actual' : ''}`;
+        bloque.className = `bloque-finde ${esPrimera ? 'actual' : ''}`;
 
         bloque.innerHTML = `
             <div class="header-finde">
                 <h2>📅 Fin de Semana: ${semana.tituloSemana}</h2>
-                <span class="badge-semana ${semana.semana > 1 ? 'proximo' : ''}">${semana.estado}</span>
+                <span class="badge-semana ${!esPrimera ? 'proximo' : ''}">${semana.estado}</span>
             </div>
             <div class="grid-tarjetas">
                 ${HTMLTarjetasCategorias}
